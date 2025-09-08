@@ -1,0 +1,1 @@
+const String movie = 'assets/animations/movie.json';
